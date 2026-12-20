@@ -1,0 +1,13 @@
+﻿post_id,creator,platform,content_type,format,date,post_time,topic,hook,duration_sec,caption_words,slide_count,views,reach,likes,comments,reposts,saves,shares,avg_watch_time_sec,skip_rate_pct,follows,collab,followers_at_post,notes
+B01,creator_B,Instagram,Reel,Short,2026-12-01,18:00,Wedding,Visual,25,10,1,13153,7794,634,1,11,13,31,15,41.9,2,yes,,collab=yes
+B02,creator_B,Instagram,Reel,Short,2026-12-02,19:00,Wedding,Visual,25,10,1,33811,25767,1100,6,11,28,55,11,35.6,8,yes,,collab=yes
+B03,creator_B,Instagram,Reel,Short,2026-12-03,20:00,Wedding,Visual,25,10,1,43038,26851,2800,19,74,44,267,12,49.6,24,yes,,collab=yes
+B04,creator_B,Instagram,Reel,Short,2026-12-04,19:30,Wedding,Text,25,10,1,46824,36021,1900,8,24,157,205,13,,13,no,,collab=no
+B05,creator_B,Instagram,Reel,Short,2026-12-05,18:30,Devotional,Visual,25,10,1,41098,23879,2900,20,73,79,344,12,52.5,14,yes,,collab=yes
+B06,creator_B,Instagram,Reel,Short,2026-12-06,20:30,Wedding,Visual,25,10,1,208129,77367,8500,8,150,478,504,14,39.2,16,yes,,collab=yes
+B07,creator_B,Instagram,Reel,Short,2026-12-07,21:00,Haldi,Visual,25,10,1,198231,22332,11300,9,124,1700,5900,13,34.2,12,yes,,collab=yes
+B08,creator_B,Instagram,Reel,Short,2026-12-08,19:00,Event,Visual,25,10,1,44242,28180,2400,8,43,126,157,12,,8,yes,,collab=yes
+B09,creator_B,Instagram,Reel,Short,2026-12-09,20:00,Wedding,Text,30,10,1,3024437,2407438,63100,45,768,5200,23800,23,25.4,124,yes,,collab=yes
+B10,creator_B,Instagram,Reel,Short,2026-12-10,18:00,Fashion,Visual,15,10,1,467394,378488,37200,122,630,2700,13900,7,,194,yes,,collab=yes
+B11,creator_B,Instagram,Reel,Short,2026-12-11,19:30,Wedding,Text,25,10,1,471727,460336,24300,13,170,1400,2900,,33.9,43,yes,,collab=yes
+B12,creator_B,Instagram,Reel,Short,2026-12-12,09:00,Devotional,Visual,15,10,1,174041,140051,25900,51,365,1200,1400,6,47.1,99,no,,collab=no

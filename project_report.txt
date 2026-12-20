@@ -1,0 +1,73 @@
+﻿Project Report: Relyx: Data-Driven Social Engagement & Relatability Analytics
+
+1. Overview
+The goal of this project is to understand how short-form videos perform and what makes viewers respond to them. To keep the analysis clean and fair, we worked with two completely separate datasets:
+
+- Instagram (creator_B): 12 real Reels (B01 to B12) recorded manually from Instagram Insights, paired with 182 real comments mapped from screenshots.
+- YouTube (youtube_creator_A): Public metrics for 22 videos collected through the YouTube Data API v3.
+
+Both platforms are stored in separate CSV files and shown in separate views inside the dashboard. We did not merge their records or compare their engagement numbers directly.
+
+2. Instagram Reels Analysis (creator_B)
+
+Data Collection and Cleaning
+We manually entered data for all 12 Reels from Instagram Insights into posts.csv so that private metrics like Reach, Shares, Saves, and Watch Time could be included while following platform rules. For comments, every @username was removed to protect user privacy, leaving 182 anonymized comments in comments.csv (matching outputs/comments_tagged.csv and creator_B_comments_nlp.csv across all 12 posts, B01 to B12).
+
+During final verification before submission, we caught and fixed two issues:
+1) Post ID alignment: 11 out of 12 post_id labels did not align between outputs/posts_metrics.csv and outputs/relatability_by_post.csv (for example, B03 and B09 were swapped). We fixed this by matching every Reel by its views count across all CSV files.
+2) ML pipeline consistency: ml_baseline.py was previously falling back to an alternate formula instead of reading outputs/posts_metrics.csv. We updated ml_baseline.py to load outputs/posts_metrics.csv directly and re-ran the full pipeline (clean.py, viral.py, ml_baseline.py, make_mysql.py). All 12 actual_viral_score values now match viral.py exactly.
+
+Key Results
+- Top Performing Reel: B09 reached 3,024,437 views, 23,800 shares, and 5,200 saves.
+- Comment Sentiment (182 comments):
+  * Positive: 149 (81.9%)
+  * Neutral: 29 (15.9%)
+  * Negative/Emotional: 4 (2.2%)
+- Relatability Tagging: 34 comments (18.7%) were tagged as Yes (relatable) and 148 comments (81.3%) as No.
+
+Post-wise Summary:
+post_id | Views     | Comments | Relatable % | viral_score
+B01     |    13,153 |        1 |        0.0% | 0.0572
+B02     |    33,811 |        5 |       20.0% | 0.0391
+B03     |    43,038 |       18 |       11.1% | 0.0857
+B04     |    46,824 |        8 |       50.0% | 0.0604
+B05     |    41,098 |       18 |        0.0% | 0.0995
+B06     |   208,129 |        8 |       25.0% | 0.0527
+B07     |   198,231 |        9 |       22.2% | 0.1634
+B08     |    44,242 |        7 |       14.3% | 0.0706
+B09     | 3,024,437 |       40 |        5.0% | 0.0479
+B10     |   467,394 |        9 |       22.2% | 0.1804
+B11     |   471,727 |       10 |        0.0% | 0.0759
+B12     |   174,041 |       49 |       36.7% | 0.1867
+
+Recommendations, Baseline Model, and Trends
+- Topic averages (from viral.py): Fashion (0.1804, 1 post), Haldi (0.1634, 1 post), Devotional (0.1431, 2 posts), Event (0.0706, 1 post), and Wedding (0.0599, 7 posts).
+- Format average: Short (0.0933 across all 12 Reels).
+- ML Benchmark (ml_baseline.py): A Ridge Regression model with Leave-One-Out Cross-Validation (LOOCV) was run directly on outputs/posts_metrics.csv across the 12 Reels, resulting in an MAE of 0.0267 and an RMSE of 0.0345.
+- External Context (trends.py): We also gathered 53 weeks of Google Trends data for India across Social Anxiety, Dating, and Exam Stress.
+
+3. YouTube Data Collection (youtube_creator_A)
+
+Collection, Privacy, and Security
+We collected public metrics for 22 YouTube videos under the label youtube_creator_A using the YouTube Data API v3 (google-api-python-client) and saved them in outputs/youtube_videos.csv (14 columns).
+
+To protect privacy, only the 11-character video_id and the label youtube_creator_A were stored. Usernames, channel names, video titles, channel_id, and full URLs were excluded. The API key was loaded from the YOUTUBE_API_KEY environment variable rather than hardcoded, a .gitignore file was used locally, and only an empty .env.example template was included in the submission ZIP.
+
+Missing API Fields and Metrics
+The YouTube API returns views, likes, comments, duration, and publish date, but it does not provide shares, saves, average watch time, or retention. Instead of replacing missing data with zeros, we recorded them as unknown. This resulted in 76 unknown cells out of 308 total (22 each for shares, saves, and avg_watch_time_sec, plus 5 unavailable likes and those same 5 for likes_per_view).
+
+Because these fields are unavailable, Instagram's viral_score formula was not applied to YouTube. Engagement was evaluated using likes_per_view across the 17 videos that had both likes and views:
+- Range: 0.004630 to 0.083833
+- Mean: 0.023111 | Median: 0.015462
+- Duration Breakdown: 17 videos are Long (60s+), 1 is Medium (31-59s), and 4 are Short (1-30s). Formal teacher approval for these duration cut-offs is still pending.
+
+4. Visualizations and Dashboard (app.py)
+Both datasets are displayed inside a single Streamlit application (app.py) verified locally at http://localhost:8501 with a platform switcher at the top so users can view Instagram (creator_B) or YouTube (youtube_creator_A) independently without merging the underlying CSV files.
+
+On the YouTube dashboard view, median views and median likes_per_view are shown alongside totals so that a few high-view videos do not skew the summary. It also lists all 22 video IDs clearly, plots views over time by publish date, and includes a Data Quality tab and a read-only Live Lookup tab.
+
+5. Limitations and Verification Status
+- Small Instagram Sample: With 12 Reels (all in Short format, 0 Long), formal A/B testing (Short vs Long) is not statistically strong, and the Ridge Regression output (MAE 0.0267, RMSE 0.0345) serves only as a small-scale benchmark.
+- Pending Approval: The video length cut-offs (Short 1-30s, Medium 31-59s, Long 60s+) are still awaiting formal teacher approval.
+- Pipeline Verification: clean.py, viral.py, ml_baseline.py, make_mysql.py, and streamlit run app.py were run and verified locally on December 19, 2026.
+- Next Steps: Connect to the official Instagram Graph API for automated data collection into MySQL, expand the dataset to 200+ Reels for reliable A/B testing, and deploy the Streamlit dashboard online.

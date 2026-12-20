@@ -1,0 +1,13 @@
+﻿date,keyword,forecast_interest,slope_per_week,trend_direction
+2026-12-20,Social Anxiety,2.08,-0.0356,Stable
+2026-12-27,Social Anxiety,2.04,-0.0356,Stable
+2027-01-03,Social Anxiety,2.0,-0.0356,Stable
+2027-01-10,Social Anxiety,1.97,-0.0356,Stable
+2026-12-20,Dating,75.0,-0.1796,Falling
+2026-12-27,Dating,74.82,-0.1796,Falling
+2027-01-03,Dating,74.64,-0.1796,Falling
+2027-01-10,Dating,74.46,-0.1796,Falling
+2026-12-20,Exam Stress,0.0,-0.0846,Falling
+2026-12-27,Exam Stress,0.0,-0.0846,Falling
+2027-01-03,Exam Stress,0.0,-0.0846,Falling
+2027-01-10,Exam Stress,0.0,-0.0846,Falling

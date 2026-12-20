@@ -1,0 +1,13 @@
+﻿post_id,topic,category,views,mapped_comments,positive_cnt,neutral_cnt,emotional_neg_cnt,relatable_cnt,positive_pct,relatable_pct
+B01,Bride in Decorated Buggy / Green Saree,Wedding,13153,1,1,0,0,0,100.0,0.0
+B02,Haldi Ceremony / Groom Smiling,Wedding,33811,5,5,0,0,1,100.0,20.0
+B03,Decorated Palakhi / Religious Procession,Devotional,43038,18,15,3,0,2,83.3,11.1
+B04,Mandav Samarambh (मांडव समारंभ),Wedding,46824,8,6,2,0,4,75.0,50.0
+B05,Religious Event / Krishna Idol & Dhol,Devotional,41098,18,18,0,0,0,100.0,0.0
+B06,Emotional Wedding Send-off (पाठवणी),Wedding / Emotional,208129,8,4,0,4,2,50.0,25.0
+B07,Haldi Fun / Groom on Floor,Wedding / Comedy,198231,9,2,7,0,2,22.2,22.2
+B08,Stage / Concert Event,Event,44242,7,7,0,0,1,100.0,14.3
+B09,Wedding Haldi / Groom (ये थांब थांब / आदी पासुन),Wedding / Comedy,3024437,40,28,12,0,2,70.0,5.0
+B10,Purple Saree Waterside Shoot,Fashion / Shoot,467394,9,7,2,0,2,77.8,22.2
+B11,Wedding Procession (चला मंगळवारी),Wedding,471727,10,9,1,0,0,90.0,0.0
+B12,Renuka Mata / Devi Devotional Reel,Devotional,174041,49,47,2,0,18,95.9,36.7

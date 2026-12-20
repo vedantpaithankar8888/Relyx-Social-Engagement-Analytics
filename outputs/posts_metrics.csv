@@ -1,0 +1,13 @@
+post_id,creator,platform,content_type,format,date,post_time,topic,hook,duration_sec,caption_words,slide_count,views,reach,likes,comments,reposts,saves,shares,avg_watch_time_sec,skip_rate_pct,follows,collab,followers_at_post,notes,viral_score,save_to_share,watch_ratio
+B01,creator_B,Instagram,Reel,Short,2026-12-01,18:00,Wedding,Visual,25,10,1,13153,7794,634,1,11,13,31,15.0,41.9,2,yes,,collab=yes,0.05724929673838668,0.41935483870967744,0.6
+B02,creator_B,Instagram,Reel,Short,2026-12-02,19:00,Wedding,Visual,25,10,1,33811,25767,1100,6,11,28,55,11.0,35.6,8,yes,,collab=yes,0.03907012510721363,0.509090909090909,0.44
+B03,creator_B,Instagram,Reel,Short,2026-12-03,20:00,Wedding,Visual,25,10,1,43038,26851,2800,19,74,44,267,12.0,49.6,24,yes,,collab=yes,0.08571494957944142,0.1647940074906367,0.48
+B04,creator_B,Instagram,Reel,Short,2026-12-04,19:30,Wedding,Text,25,10,1,46824,36021,1900,8,24,157,205,13.0,,13,no,,collab=no,0.0604177344951307,0.7658536585365854,0.52
+B05,creator_B,Instagram,Reel,Short,2026-12-05,18:30,Devotional,Visual,25,10,1,41098,23879,2900,20,73,79,344,12.0,52.5,14,yes,,collab=yes,0.09951822473113046,0.22965116279069767,0.48
+B06,creator_B,Instagram,Reel,Short,2026-12-06,20:30,Wedding,Visual,25,10,1,208129,77367,8500,8,150,478,504,14.0,39.2,16,yes,,collab=yes,0.05269808628302639,0.9484126984126984,0.56
+B07,creator_B,Instagram,Reel,Short,2026-12-07,21:00,Haldi,Visual,25,10,1,198231,22332,11300,9,124,1700,5900,13.0,34.2,12,yes,,collab=yes,0.16344567701318158,0.288135593220339,0.52
+B08,creator_B,Instagram,Reel,Short,2026-12-08,19:00,Event,Visual,25,10,1,44242,28180,2400,8,43,126,157,12.0,,8,yes,,collab=yes,0.07058903304552236,0.802547770700637,0.48
+B09,creator_B,Instagram,Reel,Short,2026-12-09,20:00,Wedding,Text,30,10,1,3024437,2407438,63100,45,768,5200,23800,23.0,25.4,124,yes,,collab=yes,0.0479097432017926,0.2184873949579832,0.7666666666666667
+B10,creator_B,Instagram,Reel,Short,2026-12-10,18:00,Fashion,Visual,15,10,1,467394,378488,37200,122,630,2700,13900,7.0,,194,yes,,collab=yes,0.18036175047176473,0.19424460431654678,0.4666666666666667
+B11,creator_B,Instagram,Reel,Short,2026-12-11,19:30,Wedding,Text,25,10,1,471727,460336,24300,13,170,1400,2900,,33.9,43,yes,,collab=yes,0.0758913524135782,0.4827586206896552,
+B12,creator_B,Instagram,Reel,Short,2026-12-12,09:00,Devotional,Visual,15,10,1,174041,140051,25900,51,365,1200,1400,6.0,47.1,99,no,,collab=no,0.18673760780505744,0.8571428571428571,0.4

@@ -1,0 +1,13 @@
+﻿post_id,topic,hook,time_slot,actual_viral_score,ml_pred_viral_score,abs_error
+B01,Wedding,Visual,Night,0.0572,0.081,0.0237
+B02,Wedding,Visual,Night,0.0391,0.0838,0.0448
+B03,Wedding,Visual,Night,0.0857,0.0765,0.0092
+B04,Wedding,Text,Night,0.0604,0.0773,0.0169
+B05,Devotional,Visual,Night,0.0995,0.0999,0.0004
+B06,Wedding,Visual,Night,0.0527,0.0817,0.029
+B07,Haldi,Visual,Night,0.1634,0.0835,0.0799
+B08,Event,Visual,Night,0.0706,0.0992,0.0286
+B09,Wedding,Text,Night,0.0479,0.0436,0.0043
+B10,Fashion,Visual,Night,0.1804,0.1408,0.0395
+B11,Wedding,Text,Night,0.0759,0.0731,0.0028
+B12,Devotional,Visual,Day,0.1867,0.1457,0.041
