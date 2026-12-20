@@ -13,6 +13,12 @@
   <img src="https://img.shields.io/badge/Plotly-Charts-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
 </p>
 
+<p align="center">
+  <a href="https://relyx-analytics.streamlit.app" target="_blank">
+    <img src="https://img.shields.io/badge/Live%20Demo-relyx--analytics.streamlit.app-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"/>
+  </a>
+</p>
+
 <p>
   <b>Dual-Platform Short-Form Video Intelligence</b> · Anonymized NLP Relatability Tagging · Isolated API Auditing · Interactive BI
 </p>
