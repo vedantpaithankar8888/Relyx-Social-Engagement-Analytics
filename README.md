@@ -78,24 +78,20 @@ Instagram's `viral_score` formula is not applied to YouTube, and we do not compa
 ## Visuals & Charts
 
 ### Instagram — Viral Score by Topic
-[outputs/charts/viral_by_topic.png]
+![Instagram — Viral Score by Topic](outputs/charts/viral_by_topic.png)
 
 ### Instagram — Save-to-Share Ratio by Topic
-[outputs/charts/save_to_share_by_topic.png]
+![Instagram — Save-to-Share Ratio by Topic](outputs/charts/save_to_share_by_topic.png)
 
 ### Instagram — Viral Score by Format (Reels)
-[outputs/charts/viral_by_format_reels.png]
+![Instagram — Viral Score by Format (Reels)](outputs/charts/viral_by_format_reels.png)
 
-### YouTube — Videos by Format (`youtube_creator_A`)
-[outputs/youtube_charts/yt_format_counts.png]
+### YouTube — Videos by Format (youtube_creator_A)
+![YouTube — Videos by Format](outputs/youtube_charts/yt_format_counts.png)
 
-### YouTube — Views by `video_id`
-[outputs/youtube_charts/yt_views_by_video.png]
+### YouTube — Views by video_id
+![YouTube — Views by video_id](outputs/youtube_charts/yt_views_by_video.png)
 
-### YouTube — `likes_per_view` (No Direct Comparison with Instagram)
-[outputs/youtube_charts/yt_likes_per_view.png]
+### YouTube — likes_per_view (No Direct Comparison with Instagram)
+![YouTube — likes_per_view](outputs/youtube_charts/yt_likes_per_view.png)
 
-
-### Power BI Dashboard
-
-### MySQL Workbench Results
