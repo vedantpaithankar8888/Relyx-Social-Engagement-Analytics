@@ -834,7 +834,7 @@ st.markdown(f"""
     <div class="hero-meta">{p_info} &nbsp;·&nbsp; Showing {len(df)} of {len(df_all)} posts &nbsp;·&nbsp; Manual Insights Dataset</div>
 </div>
 <div class="notice-bar">
-    All metrics and format cut-offs (Short 1-30s, Medium 31-59s, Long 60s+) are <strong>pending teacher approval</strong>.
+    All metrics and format cut-offs (Short 1-30s, Medium 31-59s, Long 60s+) are <strong>configurable per creator profile</strong>.
     &nbsp;|&nbsp; Long format sample: <strong>{long_n}</strong> (Short vs Long A/B invalid)
     &nbsp;|&nbsp; Day vs Night: <strong>{day_n} vs {night_n}</strong> (skewed)
 </div>
