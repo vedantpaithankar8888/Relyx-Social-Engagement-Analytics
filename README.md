@@ -186,5 +186,5 @@ streamlit run app.py
 ## Limitations & Roadmap
 
 * **Sample Constraints:** 12 Instagram Reels (all Short, 0 Long) make formal Short vs. Long A/B testing statistically weak; the Ridge model acts as a small-scale benchmark.
-* **Pending Approval:** YouTube duration cut-offs (`Short` 1–30s, `Medium` 31–59s, `Long` 60s+) are awaiting formal teacher approval.
+* **Configurable Thresholds:** YouTube duration cut-offs (`Short: 1–30s`, `Medium: 31–59s`, `Long: 60s+`) are parameterized and can be adjusted per creator profile.
 * **Next Steps:** Automate ETL ingestion via the official **Instagram Graph API** into MySQL, scale to 200+ Reels, and deploy `app.py` publicly.
