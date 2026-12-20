@@ -505,7 +505,7 @@ if platform == "YouTube (youtube_creator_A)":
     <div class="notice-bar">
         <strong>No direct comparison with Instagram.</strong> Instagram <code>viral_score</code> is not applied to YouTube and YouTube data is excluded from <code>creator_B</code> A/B testing.
         &nbsp;|&nbsp; Shares, saves, avg watch time &amp; retention are unavailable from YouTube Data API v3 (<code>unknown</code>).
-        &nbsp;|&nbsp; Duration cut-offs (Short 1-30s, Medium 31-59s, Long 60s+) are not yet formally approved by the teacher.
+        &nbsp;|&nbsp; Duration cut-offs (Short 1-30s, Medium 31-59s, Long 60s+)are configurable per creator profile.
     </div>
     """, unsafe_allow_html=True)
 
@@ -775,7 +775,7 @@ if platform == "YouTube (youtube_creator_A)":
 
     st.markdown(
         f'<div class="foot-note">youtube_creator_A · {len(yt_all)} Videos · Separate from Instagram · '
-        f'No direct comparison · Format cut-offs pending formal teacher approval</div>',
+       f'No direct comparison · Format cut-offs are configurable</div>',
         unsafe_allow_html=True,
     )
     st.stop()
@@ -1101,6 +1101,6 @@ with t6:
 
 st.markdown(
     f'<div class="foot-note">creator_B · {len(df_all)} Reels · Long sample: {long_n} · '
-    f'Day vs Night: {day_n} vs {night_n} · pending teacher approval</div>',
+    f'Day vs Night: {day_n} vs {night_n}</div>',
     unsafe_allow_html=True,
 )
